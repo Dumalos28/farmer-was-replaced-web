@@ -3,6 +3,7 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react()],
+  base: '/farmer-was-replaced-web/',
   build: {
     outDir: 'dist',
     sourcemap: true,
